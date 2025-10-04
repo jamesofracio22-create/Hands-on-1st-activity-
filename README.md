@@ -1,1 +1,0 @@
-# Hands-on-1st-activity-
